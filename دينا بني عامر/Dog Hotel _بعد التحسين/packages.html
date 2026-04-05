@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الحزم | لوفينغ هومز</title>
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+/* ===== توسيط شريط التنقل ===== */
+header nav {
+    display: flex;
+    justify-content: center; /* توسيط */
+    align-items: center;
+    padding: 5px 3%;
+}
+
+header nav ul {
+    display: flex;
+    justify-content: center; /* توسيط الروابط */
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li {
+    margin: 0 10px;
+}
+
+header nav ul li a {
+    padding: 5px 8px;
+    font-size: 14px;
+}
+
+/* الشعار */
+header nav a {
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+}
+
+/* تصغير الشعار */
+header nav a img {
+    width: 60px;
+    height: auto;
+    margin-left: 8px;
+}
+
+/* ===== باقي التصميم (بدون تغيير) ===== */
+
+/* محاذاة الصور والنصوص */
+img {
+    display: block;
+    margin: 0 auto;
+}
+
+section p,
+section h1,
+section h2,
+section h3 {
+    text-align: center;
+}
+
+/* نموذج الحجز */
+.نموذج-الحجز {
+    text-align: right;
+    max-width: 450px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* زر الحجز */
+.زر-اختيار {
+    display: block;
+    text-align: center;
+    background: #e67e22;
+    color: #fff;
+    padding: 10px 0;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.زر-اختيار:hover {
+    background: #d35400;
+}
+
+/* الفوتر */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background: #2c3e50;
+    color: #fff;
+    font-size: 13px;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+footer a:hover {
+    color: #e67e22;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<nav>
+<a href="index.html" class="الشعار">
+<img src="images/الشعار.jpg" alt="لوفينغ هومز"> لوفينغ هومز
+</a>
+
+<ul>
+<li><a href="index.html">الصفحة الرئيسية</a></li>
+<li><a href="rooms.html">الغرف والمرافق</a></li>
+<li><a href="spa.html">الحلاقة والمنتجع</a></li>
+<li><a href="vet.html">الخدمات البيطرية</a></li>
+<li><a href="outdoor.html">الأنشطة الخارجية</a></li>
+<li><a href="packages.html">الحزم المقدمة</a></li>
+<li><a href="contact.html">الاتصال والمساعدة</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="رأس-الحزم">
+<h1>الحزم المقدمة</h1>
+<p>اختر ما يناسب أليفك من الحزم المقدمة أو المخصصة</p>
+</section>
+
+<main class="حاوية-الحزم">
+
+<div class="بطاقة-حزمة">
+<h2>المميزة</h2>
+<div class="السعر">100 يومياً</div>
+<ul class="قائمة-المميزات">
+<li>المشي</li>
+<li>مساحة عشب خاصة</li>
+<li>تحديثات/صور اليومية</li>
+<li>مكافات</li>
+</ul>
+<a href="#" onclick="openForm('المميزة')" class="زر-اختيار">احجز</a>
+</div>
+
+<div class="بطاقة-حزمة">
+<h2>الكلاسيكية</h2>
+<div class="السعر">10 يومياً</div>
+<ul class="قائمة-المميزات">
+<li>المشي ثلاث مرات</li>
+<li>حظيرة لعب داخلية</li>
+<li>منطقة الاسترخاء</li>
+<li>جلسة حلاقة وتنظيف</li>
+</ul>
+<a href="#" onclick="openForm('الكلاسيكية')" class="زر-اختيار">احجز</a>
+</div>
+
+<div class="بطاقة-حزمة">
+<h2>اليوم</h2>
+<div class="السعر">20 يومياً</div>
+<ul class="قائمة-المميزات">
+<li>اليوم</li>
+<li>المشي مرتين يومياً</li>
+<li>منطقة لعب خارجية</li>
+<li>مسار الرشاقة</li>
+</ul>
+<a href="#" onclick="openForm('اليوم')" class="زر-اختيار">احجز</a>
+</div>
+
+<div class="بطاقة-حزمة">
+<h2>حزمة مخصصة 1</h2>
+<div class="السعر">حسب الطلب</div>
+<ul class="قائمة-المميزات">
+<li>تصميم حسب رغبة المالك</li>
+<li>خدمات إضافية مخصصة للكلب</li>
+<li>وجبات خاصة</li>
+<li>أنشطة مختارة</li>
+</ul>
+<a href="#" onclick="openForm('مخصصة 1')" class="زر-اختيار">احجز</a>
+</div>
+
+<div class="بطاقة-حزمة">
+<h2>حزمة مخصصة 2</h2>
+<div class="السعر">حسب الطلب</div>
+<ul class="قائمة-المميزات">
+<li>جناح فاخر خاص</li>
+<li>خدمات العناية الشخصية</li>
+<li>أنشطة تدريبية خاصة</li>
+<li>تقرير وصور يومية</li>
+</ul>
+<a href="#" onclick="openForm('مخصصة 2')" class="زر-اختيار">احجز</a>
+</div>
+
+</main>
+
+<div class="نموذج-الحجز" id="bookingForm">
+<h2>نموذج الحجز</h2>
+<form>
+<input type="text" placeholder="اسم المالك" required>
+<input type="text" placeholder="اسم الكلب" required>
+<input type="text" id="selectedPackage" readonly>
+<input type="date" required>
+<input type="tel" placeholder="07XXXXXXXX" required>
+<button type="button" onclick="alert('تم الحجز بنجاح')">إرسال</button>
+</form>
+</div>
+
+<footer>
+<div class="روابط-التواصل">
+<a href="https://www.facebook.com">فيسبوك</a> |
+<a href="https://www.instagram.com">إنستغرام</a> |
+<a href="https://wa.me/966500000000">واتساب</a>
+</div>
+
+<div>© 2026 فندق لوفينغ هومز للكلاب</div>
+</footer>
+
+<script>
+function openForm(p){
+document.getElementById("bookingForm").style.display="block";
+document.getElementById("selectedPackage").value = p;
+document.getElementById("bookingForm").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>

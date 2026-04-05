@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نموذج الحجز | لوفينغ هومز</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<nav>
+<a href="index.html" class="الشعار">
+<img src="images/الشعار.jpg" alt="لوفينغ هومز"> لوفينغ هومز
+</a>
+<ul>
+<li><a href="rooms.html">نوع الغرف</a></li>
+<li><a href="spa.html">الحلاقة والمنتجع</a></li>
+<li><a href="outdoor.html">الأنشطة الخارجية</a></li>
+</ul>
+</nav>
+</header>
+<main class="المحتوى-الرئيسي">
+<div class="صندوق-النموذج">
+<h2>نموذج الحجز</h2>
+<form id="نموذج_الحجز">
+<div class="مجموعة-حقل">
+<label>الاسم</label>
+<input type="text" id="name" required>
+</div>
+<div class="مجموعة-حقل">
+<label>نوع الغرفة</label>
+<select id="roomType">
+<option>غرف مزودة بتدفئة أرضية</option>
+<option>حظيرة اللعب الداخلية</option>
+</select>
+</div>
+<div class="مجموعة-حقل">
+<label>الحلاقة</label>
+<select id="grooming">
+<option>حمام ملكي</option>
+<option>قص وتصفيف</option>
+<option>العناية بالفراء</option>
+</select>
+</div>
+<div class="مجموعة-حقل">
+<label>النشاط</label>
+<select id="activities">
+<option>اللعب الجماعي</option>
+<option>مسارات الرشاقة</option>
+<option>الاسترخاء في الطبيعة</option>
+</select>
+</div>
+<button type="submit" class="زر-تأكيد">تأكيد الحجز</button>
+</form>
+</div>
+</main>
+<footer>
+<div class="روابط-التواصل">
+<a href="https://www.facebook.com" target="_blank">فيسبوك</a> |
+<a href="https://www.instagram.com" target="_blank">إنستغرام</a> |
+<a href="https://wa.me/966500000000" target="_blank">واتساب</a> |
+<a href="mailto:info@lovinghomes.com">البريد</a>
+</div>
+<div class="حقوق">
+© 2026 فندق لوفينغ هومز للكلاب
+</div>
+</footer>
+<script>
+document.getElementById('نموذج_الحجز').addEventListener('submit', function(e){
+e.preventDefault();
+let name = document.getElementById('name').value;
+alert("تم الحجز بنجاح يا " + name + " ✔");
+});
+</script>
+</body>
+</html>

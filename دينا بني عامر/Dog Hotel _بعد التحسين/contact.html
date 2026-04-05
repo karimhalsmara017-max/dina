@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الاتصال والمساعدة | لوفينغ هومز</title>
+<style>
+/* ===== عام ===== */
+body {
+font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+margin: 0;
+background: #f4f7f6;
+color: #333;
+line-height: 1.6;
+font-size: 16px;
+padding-top: 60px;
+padding-bottom: 60px;
+}
+/* ===== الهيدر ===== */
+header {
+background: #2c3e50;
+padding: 10px 5%;
+position: fixed;
+top: 0;
+width: 100%;
+z-index: 1000;
+}
+/* فقط تعديل التوسيط */
+nav {
+display: flex;
+justify-content: center; /* توسيط المحتوى */
+align-items: center;
+gap: 30px;
+}
+/* الشعار */
+nav .الشعار {
+display: flex;
+align-items: center;
+color: #fff;
+text-decoration: none;
+font-weight: bold;
+}
+
+nav .الشعار img {
+width: 60px;
+height: auto;
+margin-left: 10px;
+}
+
+/* القائمة */
+nav ul {
+list-style: none;
+display: flex;
+gap: 15px;
+margin: 0;
+padding: 0;
+align-items: center;
+}
+
+nav ul li a {
+color: #fff;
+text-decoration: none;
+padding: 8px 12px;
+border-radius: 5px;
+transition: 0.3s;
+}
+
+nav ul li a:hover {
+background: #1abc9c;
+}
+
+/* ===== الأقسام ===== */
+section.hero {
+text-align: center;
+padding: 60px 20px 30px 20px;
+background: #dff9fb;
+}
+
+section.hero h1 {
+font-size: 2rem;
+color: #2c3e50;
+margin-bottom: 10px;
+}
+
+section.hero p {
+color: #555;
+font-size: 1.1rem;
+}
+
+/* ===== محتوى الصفحة ===== */
+section.container {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 20px;
+padding: 20px;
+}
+
+.card {
+background: #fff;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+width: 300px;
+text-align: right;
+}
+
+.card h2 {
+color: #2c3e50;
+margin-bottom: 15px;
+}
+
+/* معلومات التواصل */
+.info-item {
+background: #f1f6f5;
+margin: 8px 0;
+padding: 10px;
+border-radius: 6px;
+}
+
+/* نموذج الإرسال */
+form input, form textarea {
+width: 100%;
+padding: 10px;
+margin: 8px 0;
+border: 1px solid #ddd;
+border-radius: 6px;
+font-family: inherit;
+}
+
+form button {
+width: 100%;
+padding: 12px;
+background: #e67e22;
+color: #fff;
+border: none;
+border-radius: 6px;
+font-weight: bold;
+cursor: pointer;
+margin-top: 10px;
+}
+form button:hover {
+background: #d35400;
+}
+/* ===== الفوتر ===== */
+footer {
+background: #2c3e50;
+color: #fff;
+text-align: center;
+padding: 20px 0;
+font-size: 14px;
+position: fixed;
+bottom: 0;
+width: 100%;
+}
+
+footer a {
+color: #fff;
+text-decoration: none;
+margin: 0 10px;
+}
+
+footer a:hover {
+color: #e67e22;
+}
+
+/* ===== ريسبونسف ===== */
+@media(max-width:768px){
+section.container {
+flex-direction: column;
+align-items: center;
+}
+
+.card { width: 90%; }
+
+nav {
+flex-direction: column;
+gap: 10px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<a href="index.html" class="الشعار">
+<img src="images/الشعار.jpg" alt=""> لوفينغ هومز
+</a>
+
+<ul>
+<li><a href="index.html">الصفحة الرئيسية</a></li>
+<li><a href="rooms.html">الغرف والمرافق</a></li>
+<li><a href="spa.html">الحلاقة والمنتجع</a></li>
+<li><a href="vet.html">الخدمات البيطرية</a></li>
+<li><a href="outdoor.html">الأنشطة الخارجية</a></li>
+<li><a href="packages.html">الحزم المقدمة</a></li>
+<li><a href="contact.html">الاتصال والمساعدة</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<h1>تواصل معنا</h1>
+<p>نسعد دائمًا بالرد على استفساراتك ومساعدتك في أي وقت</p>
+</section>
+
+<section class="container">
+<div class="card">
+<h2>معلومات التواصل</h2>
+<div class="info-item">📍 هونج قونغ</div>
+<div class="info-item">📞 0500000000</div>
+<div class="info-item">✉️ info@lovinghomes.com</div>
+</div>
+
+<div class="card">
+<h2>أرسل رسالة</h2>
+<form id="form">
+<input type="text" placeholder="الاسم" required>
+<input type="email" placeholder="البريد الإلكتروني" required>
+<input type="text" placeholder="عنوان الرسالة">
+<textarea placeholder="اكتب رسالتك هنا" required></textarea>
+<button type="submit">إرسال</button>
+</form>
+</div>
+</section>
+<footer>
+<div class="footer-links">
+<a href="#">فيسبوك</a> |
+<a href="#">إنستغرام</a> |
+<a href="#">واتساب</a> |
+<a href="#">البريد</a>
+</div>
+<div>© 2026 لوفينغ هومز</div>
+</footer>
+<script>
+document.getElementById("form").addEventListener("submit", function(e){
+e.preventDefault();
+alert("تم إرسال الرسالة بنجاح ✔");
+});
+</script>
+</body>
+</html>

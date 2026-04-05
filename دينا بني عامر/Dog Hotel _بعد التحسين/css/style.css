@@ -1,0 +1,143 @@
+/* ===== عام ===== */
+body {
+font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+margin: 0;
+background: #f4f7f6;
+color: #333;
+line-height: 1.6;
+font-size: 16px;
+padding-top: 60px; /* مساحة للهيدر */
+padding-bottom: 60px; /* مساحة للفوتر */
+}
+/* ===== الهيدر ===== */
+header {
+background: #2c3e50;
+padding: 10px 5%;
+position: fixed;
+top: 0;
+width: 100%;
+z-index: 1000;
+}
+nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+/* شعار الموقع */
+.logo {
+display: flex;
+align-items: center;
+color: #fff;
+text-decoration: none;
+}
+.logo img {
+width: 60px;
+margin-left: 10px;
+}
+.logo span { font-size: 1.2rem; font-weight: bold; }
+/* قائمة التنقل */
+nav ul {
+list-style: none;
+display: flex;
+gap: 15px;
+margin: 0;
+padding: 0;
+}
+nav ul li a {
+color: #fff;
+text-decoration: none;
+padding: 8px 12px;
+border-radius: 5px;
+transition: 0.3s;
+}
+nav ul li a:hover { background: #1abc9c; }
+/* القائمة على الشاشات الصغيرة */
+@media(max-width:768px){
+nav ul {
+flex-direction: column;
+position: absolute;
+top: 60px;
+right: 0;
+width: 200px;
+display: none;
+padding: 10px;
+background: #2c3e50;
+}
+nav ul.show { display: flex; }
+.menu-toggle { display: block; cursor: pointer; font-size: 1.5rem; color: #fff; }
+}
+/* ===== الصور ===== */
+img { max-width: 200px; height: auto; }
+/* ===== نصوص الأقسام في الوسط ===== */
+section p, section h1, section h2, section h3 { text-align: center; }
+/* ===== الحزم ===== */
+.حاوية-الحزم {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 20px;
+padding: 20px;
+}
+.بطاقة-حزمة {
+background: #fff;
+width: 280px;
+padding: 20px;
+text-align: right;
+border: 1px solid #ddd;
+border-radius: 10px;
+box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+.بطاقة-حزمة h2 { margin-bottom: 15px; color: #2c3e50; }
+.السعر { font-size: 22px; color: #e67e22; margin: 10px 0; }
+.قائمة-المميزات { list-style: none; padding:0; margin:10px 0; }
+.قائمة-المميزات li { margin-bottom:8px; }
+.زر-اختيار {
+display: block;
+text-align: center;
+background: #e67e22;
+color: #fff;
+padding: 10px 0;
+border-radius:6px;
+text-decoration:none;
+font-weight:bold;
+margin-top:10px;
+cursor:pointer;
+}
+.زر-اختيار:hover { background:#d35400; }
+/* ===== نموذج الحجز ===== */
+.نموذج-الحجز {
+display:none;
+max-width:450px;
+margin:30px auto;
+background:#fff;
+padding:25px;
+border-radius:12px;
+box-shadow:0 4px 15px rgba(0,0,0,0.05);
+text-align:right;
+}
+.نموذج-الحجز h2 { text-align:center; margin-bottom:20px; color:#2c3e50; }
+.نموذج-الحجز input, .نموذج-الحجز select, .نموذج-الحجز textarea {
+width:100%; padding:10px; margin:6px 0; border:1px solid #ddd; border-radius:6px;
+}
+.نموذج-الحجز button { width:100%; padding:12px; background:#e67e22; color:#fff; border:none; border-radius:6px; font-weight:bold; margin-top:10px; cursor:pointer; }
+.نموذج-الحجز button:hover { background:#d35400; }
+/* ===== الفوتر ===== */
+footer {
+background:#2c3e50;
+color:#fff;
+text-align:center;
+padding:30px 0;
+font-size:13px;
+position: fixed;
+bottom:0;
+width:100%;
+}
+footer a { color:#fff; text-decoration:none; margin:0 10px; }
+footer a:hover { color:#e67e22; }
+/* ===== ريسبونسف ===== */
+@media(max-width:768px){
+.حاوية-الحزم { flex-direction: column; align-items:center; }
+.بطاقة-حزمة { width:90%; }
+nav ul { flex-direction: column; align-items:center; margin-top:15px; }
+nav li { margin:5px 0; }
+}
